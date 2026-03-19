@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Deletion - Unipair</title>
+    <style>
+        :root {
+            --primary-color: #0F051A;
+            --accent-color: #FF2DAA;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --border-color: #e1e8ed;
+            --danger-color: #dc3545;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 50px;
+            background: var(--card-bg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-radius: 16px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            margin: 0;
+            font-size: 2.4rem;
+            font-weight: 800;
+        }
+
+        .alert {
+            background-color: #fff3f3;
+            border-left: 4px solid var(--danger-color);
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+
+        .alert h3 {
+            margin-top: 0;
+            color: var(--danger-color);
+            font-size: 1.1rem;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            margin-top: 35px;
+            font-size: 1.6rem;
+            font-weight: 700;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 20px;
+        }
+
+        .method-box {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border: 1px solid var(--border-color);
+        }
+
+        .method-box h3 {
+            margin-top: 0;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: transform 0.2s, background-color 0.2s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background-color: #2d1b4d;
+            transform: translateY(-1px);
+        }
+
+        .btn-danger {
+            background-color: var(--danger-color);
+        }
+
+        .btn-danger:hover {
+            background-color: #c82333;
+        }
+
+        ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 0;
+                padding: 30px 20px;
+                border-radius: 0;
+            }
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Account Deletion</h1>
+        <p>Unipair Mobile Application</p>
+    </header>
+
+    <div class="alert">
+        <h3>Important Notice</h3>
+        <p>Deleting your account is permanent. This action will remove all your profile data, photos, and history from our active systems. This cannot be undone.</p>
+    </div>
+
+    <h2>How to Delete Your Account</h2>
+    
+    <div class="method-box">
+        <h3>Method 1: In-App (Recommended)</h3>
+        <p>The fastest way to delete your account is directly through the Unipair app:</p>
+        <ol>
+            <li>Open the <strong>Unipair</strong> app.</li>
+            <li>Go to <strong>Settings</strong>.</li>
+            <li>Tap on <strong>Account</strong>.</li>
+            <li>Select <strong>Delete Account</strong> and confirm your choice.</li>
+        </ol>
+    </div>
+
+    <div class="method-box">
+        <h3>Method 2: Web Request</h3>
+        <p>If you no longer have the app installed, you can submit a manual deletion request via email:</p>
+        <p>Please click the button below to generate a pre-filled request email from your registered account.</p>
+        <a href="mailto:unipair.24@gmail.com?subject=Account Deletion Request - Unipair&body=Hello Unipair Support,%0D%0A%0D%0AI would like to request the permanent deletion of my Unipair account and all associated data.%0D%0A%0D%0ARegistered Email: [Enter Your Email]%0D%0AApp Version: [Optional]%0D%0AReason for Deletion: [Optional]" class="btn btn-danger">Request Deletion via Email</a>
+        <p style="margin-top: 15px; font-size: 0.85rem; color: #666;">Alternatively, you can email us directly at <strong>unipair.24@gmail.com</strong> with the subject "Account Deletion Request".</p>
+    </div>
+
+    <h2>What Data is Deleted?</h2>
+    <ul>
+        <li>Your personal profile information (Name, Bio, etc.)</li>
+        <li>Your login credentials and account tokens.</li>
+        <li>All photos and media uploaded by you.</li>
+        <li>Interaction history and preferences.</li>
+    </ul>
+
+    <h2>What Data is Retained?</h2>
+    <p>We may retain certain information as required by law (such as for tax or regulatory compliance) or for legitimate business purposes (such as fraud prevention or to fulfill legal obligations). Any retained data will be securely stored and isolated.</p>
+
+    <h2>Timeframe</h2>
+    <p>Manual deletion requests are typically processed within <strong>30 days</strong>. You will receive a confirmation email once your account and data have been permanently removed.</p>
+
+    <div class="footer-note">
+        <p>&copy; 2026 Unipair Inc. | <a href="privacy-policy.html">Privacy Policy</a></p>
+    </div>
+</div>
+
+</body>
+</html>
