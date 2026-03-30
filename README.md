@@ -1,13 +1,58 @@
-# Unipair Legal Documents
+# Welcome to your Expo app 👋
 
-This repository contains the official Privacy Policy and Account Deletion Request pages for the Unipair mobile application.
+This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Files
-- `privacy-policy.html`: The comprehensive privacy policy compliant with Play Store and App Store requirements.
-- `delete-account.html`: The web-based account deletion request page as mandated by Google Play's 2024 data safety policies.
+## Get started
 
-## Hosting on GitHub Pages
-To make these pages available at a public URL:
-1. Initialize this folder as its own git repository.
-2. Push to a new GitHub repository named `unipair-legal`.
-3. Enable **GitHub Pages** in the repository settings.
+1. Install dependencies
+
+   ```bash
+   npm install
+   ```
+
+2. Start the app
+
+   ```bash
+   npx expo start
+   ```
+
+In the output, you'll find options to open the app in a
+
+- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
+- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
+- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
+- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+
+You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+
+## Get a fresh project
+
+When you're ready, run:
+
+```bash
+npm run reset-project
+```
+
+This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+
+## Learn more
+
+To learn more about developing your project with Expo, look at the following resources:
+
+- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
+- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+
+## Legal & Safety
+
+For compliance with Google Play and Apple App Store policies, see the following documents:
+
+- [Privacy Policy](privacy-policy.html)
+- [Safety Standards](safety-standards.html)
+- [Account Deletion](delete-account.html)
+
+## Join the community
+
+Join our community of developers creating universal apps.
+
+- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
+- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
